@@ -1,0 +1,12 @@
+{
+  "name": "pronosticos-deportivos",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "@google/genai": "^0.1.1"
+  }
+}
